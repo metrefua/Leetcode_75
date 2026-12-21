@@ -10,8 +10,9 @@
 
 ## Complexity Analysis
 - **Time Complexity: O(n+m)**
-
+    because the concatenation takes n+m complexity though gcd takes O(log(min(n,m))) -because eculidean reduces very quickly and the string slicing takes o(min(n,m)). When we simpify them we will get O(n+m)
 - **Space Complexity: O(n+m)**
+    because of concatenation, the gcd only uses two varible so it is constant space. and the slicing creating new string takes O(min(n,m))
 
 ## Edge Cases
 

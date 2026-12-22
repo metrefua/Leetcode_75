@@ -1,6 +1,6 @@
-# 
+# 334. Increasing Triplet Subsequence
 
-**Difficulty**: Easy
+**Difficulty**: Medium
 **Topic**: Array/String
 
 

@@ -13,4 +13,4 @@
 - **Space Complexity: O(h)**: The recursive calls use space on the call stack based on the height of the tree. In the worst case, the tree is completely unbalanced, so the space is O(n). For a balanced tree, it is O(log n).
 
 ## Edge Cases
-    If the tree is empty, I return 0 because it has no nodes. If the tree contains only a root node, I return 1. If the tree is unbalanced, I still get the correct answer because I always choose the deeper subtree before adding the current node.
+If the tree is empty, I return 0 because it has no nodes. If the tree contains only a root node, I return 1. If the tree is unbalanced, I still get the correct answer because I always choose the deeper subtree before adding the current node.
